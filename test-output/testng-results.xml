@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-26T15:01:05 IST" name="Suite" finished-at="2025-09-26T15:01:25 IST" duration-ms="20347">
+    <groups>
+    </groups>
+    <test started-at="2025-09-26T15:01:05 IST" name="Test" finished-at="2025-09-26T15:01:25 IST" duration-ms="20347">
+      <class name="com_TestCases.Tc_06_BookedItinerary">
+        <test-method is-config="true" signature="OpenApplication(java.lang.String,java.lang.String)[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:05 IST" name="OpenApplication" finished-at="2025-09-26T15:01:10 IST" duration-ms="5111" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://adactinhotelapp.com/index.php]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenApplication -->
+        <test-method signature="loginp()[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:11 IST" name="loginp" finished-at="2025-09-26T15:01:12 IST" duration-ms="1825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginp -->
+        <test-method signature="searchhotel()[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:12 IST" name="searchhotel" finished-at="2025-09-26T15:01:14 IST" duration-ms="1253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchhotel -->
+        <test-method signature="selecthotel()[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:14 IST" name="selecthotel" finished-at="2025-09-26T15:01:15 IST" duration-ms="1355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selecthotel -->
+        <test-method signature="bookAhotel()[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:15 IST" name="bookAhotel" finished-at="2025-09-26T15:01:19 IST" duration-ms="4297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookAhotel -->
+        <test-method signature="booking()[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:19 IST" name="booking" finished-at="2025-09-26T15:01:25 IST" duration-ms="5532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- booking -->
+        <test-method is-config="true" signature="closeapplication()[pri:0, instance:com_TestCases.Tc_06_BookedItinerary@1165b38]" started-at="2025-09-26T15:01:25 IST" name="closeapplication" finished-at="2025-09-26T15:01:25 IST" duration-ms="352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapplication -->
+      </class> <!-- com_TestCases.Tc_06_BookedItinerary -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
